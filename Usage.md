@@ -1,5 +1,3 @@
-# Usage
-
 ## Simple usage
 
 1. Click the WP2HTML link in the sidebar, go to the plugins page.
@@ -32,6 +30,8 @@ RewriteRule . /index.php [L]
 &nbsp;
 
 ***
+
+# 日本語
 
 ## 簡単な使い方
 
