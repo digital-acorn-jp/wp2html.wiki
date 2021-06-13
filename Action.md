@@ -1,5 +1,3 @@
-# Action
-
 ## `save_post`
 
 When you save a post, you can trigger the action.
