@@ -9,6 +9,8 @@
 
 ## Notice
 
+### Accessibility
+
 If you generate static HTML at the same level as WordPress `home` , then this plugin will refer to that static HTML and you will not be able to get the WordPress page.  
 In that case, comment out the line in `.htaccess` as follows to refer to the WordPress page.
 
@@ -25,6 +27,11 @@ RewriteRule . /index.php [L]
 </IfModule>
 # END WordPress
 ```
+
+### Assets
+
+If you export to a different path from WordPress, CSS, Javascript, and images will not be exported. Please prepare them separately.
+
 &nbsp;
 
 &nbsp;
@@ -44,6 +51,8 @@ RewriteRule . /index.php [L]
 
 ## 注意
 
+### アクセスについて
+
 もしWordPressの `home` と同一階層に静的HTMLを生成してしまうと、その後このプラグインはその静的HTMLを参照してしまうので、WordPressのページを取得できなくなります。  
 その時は以下のように `.htaccess` の行をコメントアウトしてWordPressのページを参照するようにしてください。
 
@@ -60,3 +69,7 @@ RewriteRule . /index.php [L]
 </IfModule>
 # END WordPress
 ```
+
+### アセット類
+
+WordPressと別のパスに書き出す場合は、CSSやJavascriptや画像は書き出されません。別途用意してください。
