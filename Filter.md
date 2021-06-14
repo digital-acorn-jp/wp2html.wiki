@@ -84,6 +84,8 @@ add_filter( 'wp2html_get_static_html_from_url', 'func_wp2html_get_static_html_fr
 This filter is used to manipulate the path where static HTML is saved.  
 このフィルターは静的HTMLを保存するパスを操作するために利用します。
 
+### Example.
+
 ```
 function func_wp2html_change_file_path( $path ) {
     // Do something to process.
@@ -91,6 +93,8 @@ function func_wp2html_change_file_path( $path ) {
 }
 add_filter( 'wp2html_change_file_path', 'func_wp2html_change_file_path', 10, 1);
 ```
+
+&nbsp;
 
 ## `wp2html_detoxify_path`
 
