@@ -126,7 +126,7 @@ This filter is used to exclude the `home` URL from the given URL. If they are no
 ### Example.
 
 ```
-function func_wp2html_remove_home_from_url( $url) {
+function func_wp2html_remove_home_from_url( $url ) {
     // Do something to process.
     return $url;
 }
@@ -151,4 +151,22 @@ function func_wp2html_create_paths_from_database( $paths ) {
     return $paths;
 }
 add_filter( 'wp2html_create_paths_from_database', 'func_wp2html_create_paths_from_database', 10, 1);
+```
+
+&nbsp;
+
+## `wp2html_change_base_path`
+
+This filter changes the base path to output static HTML.  
+このフィルターは静的HTMLを出力するベースパスを変更します。
+
+### Example.
+
+```
+function func_wp2html_change_base_path( $path ) {
+    // The path must not end with a slash.
+    // パスはスラッシュで終えてはなりません。
+    return '/var/www/html/test';
+}
+add_filter( 'wp2html_change_base_path', 'func_wp2html_change_base_path', 10, 1);
 ```
